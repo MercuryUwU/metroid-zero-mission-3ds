@@ -4,7 +4,7 @@
 
 The GBA game, recompiled to run directly on the New 3DS. It is not an emulator. 
 
-<img src="images/cover.png" alt="Fan-made box cover" width="420">
+![cover](images/cover.png)
 
 ## Support
 
