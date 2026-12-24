@@ -1,6 +1,6 @@
 # Metroid Zero Mission for 3DS
 
-> **Version 0.4.** Tested on a New 3DS.
+> **Version 1.0.** Tested on a New 3DS.
 
 The GBA game, recompiled to run directly on the New 3DS. It is not an emulator. 
 
@@ -12,7 +12,7 @@ Donations are very much appreciated, but never required: ☕ [ko-fi.com/mercuryu
 
 ## Download
 
-- [Download 0.4 (.zip)](downloads/MetroidZeroMission-3DS-v0.4.zip): `.cia` for FBI and `.3dsx` for the Homebrew Launcher.
+- [Download 1.0 (.zip)](downloads/MetroidZeroMission-3DS-v1.0.zip): `.cia` for FBI and `.3dsx` for the Homebrew Launcher.
 
 Keep this download private: the program contains some of the original game's own tables, compiled from the decompilation's source.
 
@@ -23,10 +23,11 @@ Keep this download private: the program contains some of the original game's own
 Your New 3DS, New 3DS XL or New 2DS XL needs custom firmware (Luma3DS).
 1. Unzip the download.
 2. Put your ROM (any file name) in `/3ds/MetroidZeroMission/` on the SD card.
-3. Install `MetroidZeroMission-3DS-v0.4.cia` with FBI, or start `MetroidZeroMission-3DS-v0.4.3dsx` from the Homebrew Launcher.
+3. Install `MetroidZeroMission-3DS-v1.0.cia` with FBI, or start `MetroidZeroMission-3DS-v1.0.3dsx` from the Homebrew Launcher.
 
-## New in 0.4
+## New in 1.0
 
+- First full release: the same build as 0.4, with a new version number.
 - The bottom screen always opens on the Map.
 - Since 0.3: Map and Items pages. "Go to" shows the Chozo statue hints you have found.
 - Since 0.2: picture sizes Wide, Full, Original and Small.
