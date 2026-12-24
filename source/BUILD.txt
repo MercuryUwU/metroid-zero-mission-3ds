@@ -1,0 +1,5 @@
+Build: devkitARM + libctru/citro2d/citro3d, makerom, bannertool, cmake, ninja.
+1. git clone https://github.com/kalasyan/metroid-zm-recomp ; git checkout b33c9df89b5e583d5192a56db63c9655fb51b4a2
+2. python3 gba3ds/apply.py <checkout>     adds the 3DS host and its patches (run once, on a clean checkout)
+3. gba3ds/build.sh zm shows the cmake and ninja calls. Edit the paths at its top first.
+gba3ds/m32.sh builds the 32-bit PC test version.
