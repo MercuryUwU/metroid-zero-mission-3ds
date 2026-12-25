@@ -12,18 +12,16 @@ Donations are very much appreciated, but never required: ☕ [ko-fi.com/mercuryu
 
 ## Download
 
-- [Download 1.0 (.zip)](downloads/MetroidZeroMission-3DS-v1.0.zip): `.cia` for FBI and `.3dsx` for the Homebrew Launcher.
-
-Keep this download private: the program contains some of the original game's own tables, compiled from the decompilation's source.
+There is no ready-made download. This repository has the source code of the 3DS port, and you build the app with your own copy of the game: see [source/BUILD.txt](source/BUILD.txt).
 
 **No ROM is included.** You need your own copy: Metroid Zero Mission (USA), 8 MB, sha1 `5de8536afe1f0078ee6fe1089f890e8c7aa0a6e8`.
 
 ## Install
 
 Your New 3DS, New 3DS XL or New 2DS XL needs custom firmware (Luma3DS).
-1. Unzip the download.
+1. Build the `.cia` or `.3dsx` (see [source/BUILD.txt](source/BUILD.txt)).
 2. Put your ROM (any file name) in `/3ds/MetroidZeroMission/` on the SD card.
-3. Install `MetroidZeroMission-3DS-v1.0.cia` with FBI, or start `MetroidZeroMission-3DS-v1.0.3dsx` from the Homebrew Launcher.
+3. Install the `.cia` with FBI, or start the `.3dsx` from the Homebrew Launcher.
 
 ## New in 1.0
 
