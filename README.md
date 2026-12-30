@@ -12,7 +12,7 @@ Donations are very much appreciated, but never required: ☕ [ko-fi.com/mercuryu
 
 ## Download
 
-- [Download 1.0 from Releases](../../releases/latest): `MetroidZeroMission-3DS-v1.0.zip` has the `.cia` for FBI and the `.3dsx` for the Homebrew Launcher.
+- [Download 1.0 (.zip)](https://github.com/MercuryUwU/metroid-zero-mission-3ds/releases/download/v1.0/MetroidZeroMission-3DS-v1.0.zip): it has the `.cia` for FBI and the `.3dsx` for the Homebrew Launcher.
   SHA-256 `8f7947c87349589bbadf845eff0ad5379032bcedfeef1bed49fde86a9db92087`
 
 **No ROM is included.** You need your own copy: Metroid Zero Mission (USA), 8 MB, sha1 `5de8536afe1f0078ee6fe1089f890e8c7aa0a6e8`.
